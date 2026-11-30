@@ -1,0 +1,15 @@
+# MyST build outputs
+_build
+
+# Private material: never publish
+# Exam papers with solutions (includes this year's unseen exam)
+LectureNotes/
+# Textbook instructor solutions manuals (copyright, instructors only)
+CutnellAndJohnson/
+
+# Local Python environment
+.venv/
+
+# Mac and editor clutter
+.DS_Store
+*~

@@ -1,0 +1,29 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 334dca17-534d-4374-8066-701ebec95d88
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/dorksquith/FoundationMechanics
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: intro.md
+    - file: battle_cards.md
+    - file: 01_numbersunitsdirections.md
+    - file: 02_kinematics.md
+    - file: 03_projectiles.md
+    - file: 04_relmo_newton.md
+    - file: 05_forces.md
+    - file: 06_ucm.md
+    - file: 07_energy.md
+    - file: 08_momentum.md
+    - file: 09_angular_vars.md
+    - file: 10_rotation.md
+site:
+  template: book-theme
+  options:
+    style: _static/custom.css
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
