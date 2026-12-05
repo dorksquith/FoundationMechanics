@@ -35,7 +35,7 @@ The hand-drawn figures use the same colours everywhere, and every arrow also has
 Colour key for the hand-drawn figures.
 ```
 
-You can switch between light and dark mode with the sun/moon icon at the top right of the page. A PDF version of the book [v1: 05-12-26] is on Canvas.
+You can switch between light and dark mode with the sun/moon icon at the top right of the page. A PDF version of the book (v1.0, 5 December 2026) is on Canvas. See the [version history](https://github.com/dorksquith/FoundationMechanics/blob/main/CHANGELOG.md) for what has changed.
 
 ## How to revise: pick your cactus
 
@@ -53,7 +53,7 @@ Everyone comes to this module from a different place. Pick the level that sounds
 :::{card} 🌵🌵 Two cactuses: "I want to ace the exam"
 
 - Learn **all** the battle cards, including every **Watch out** line. Those are the mistakes that lose marks.
-- Do the past papers on Canvas under timed conditions, then mark your own work with the marking scheme.
+- Do the past papers on Canvas under timed conditions, then check your working against the battle cards and the worked examples in these notes.
 - Try more problems from the end of the matching Cutnell & Johnson chapter.
 - Explain a worked example out loud to a friend. If you get stuck, that is the bit to revise.
 

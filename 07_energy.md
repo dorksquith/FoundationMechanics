@@ -70,7 +70,7 @@ If multiple forces act, the **net work** is $\mathsf{\sum W = F_{net}\,\textsf{c
 
 ```{figure} figures/hand/web/7_work.png
 :alt: Two free-body diagrams. Left: a pushing force F_A at angle phi below the horizontal, split into F_A cos phi along the motion and F_A sin phi, labelled wasted; with F_N, F_g, friction F_mu and a green double arrow ma along the motion. Right: on a slope, a force F_A at 90 degrees to the motion, labelled cos phi = 0, all wasted.
-:width: 937px
+:width: 100%
 
 Only the component of the force along the motion does work. At 90° to the motion, a force does no work at all.
 ```

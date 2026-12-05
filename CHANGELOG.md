@@ -1,0 +1,10 @@
+# Version history
+
+Each version is tagged in git and published as a GitHub Release with the PDF attached. The website always shows the latest version.
+
+- Minor versions (v1.1, v1.2, …): corrections and additions during the year.
+- Major versions (v2.0, …): a new academic year's edition or a big restructure.
+
+## v1.0 (5 December 2026)
+
+First public release: revision notes for all ten chapters, 46 battle cards, Table of Physical Constants, hand-drawn figures, practice problems at three levels (🌵 Warm-up, 🌵🌵 Exam style, 🌵🌵🌵 Going further) and optional Python examples.

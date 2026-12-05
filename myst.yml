@@ -2,7 +2,7 @@
 version: 1
 project:
   id: 334dca17-534d-4374-8066-701ebec95d88
-  # title:
+  title: Foundation Mechanics (F3207)
   # description:
   # keywords: []
   # authors: []
@@ -28,6 +28,7 @@ project:
     - file: 10_rotation.md
     - file: optional-python.md
 site:
+  title: Foundation Mechanics (F3207)
   template: book-theme
   options:
     style: _static/custom.css

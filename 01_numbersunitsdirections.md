@@ -161,10 +161,10 @@ $\mathsf{\theta}$ is measured anticlockwise from the positive x-axis. A negative
 
 
 ```{figure} figures/hand/web/1_vector.png
-:alt: Four sketches of a vector a, one in each quadrant of the x-y axes. In each, the angle theta is measured anticlockwise from the positive x-axis, and a right triangle beside it shows the components a_x and a_y and an angle in the triangle. First quadrant: tan theta = a_y / a_x. Second quadrant: tan phi = a_y / (minus a_x). Third quadrant: tan phi = (minus a_y) / (minus a_x). Fourth quadrant: tan phi = (minus a_y) / a_x.
-:width: 580px
+:alt: Four sketches of a vector a, one in each quadrant of the x-y axes, arranged in a 2 by 2 grid in the same positions as the quadrants (second top left, first top right, third bottom left, fourth bottom right). In each, the angle theta is measured anticlockwise from the positive x-axis, and a right triangle beside it shows the components a_x and a_y and an angle in the triangle. First quadrant: tan theta = a_y / a_x. Second quadrant: tan phi = a_y / (minus a_x). Third quadrant: tan phi = (minus a_y) / (minus a_x). Fourth quadrant: tan phi = (minus a_y) / a_x.
+:width: 620px
 
-A vector in each quadrant. The angle $\mathsf{\theta}$ is always measured anticlockwise from the positive x-axis; the angle $\mathsf{\phi}$ inside each triangle is what $\mathsf{\textsf{tan}^{-1}}$ of the side lengths gives you.
+A vector in each quadrant, each sketch placed where its quadrant is. The angle $\mathsf{\theta}$ is always measured anticlockwise from the positive x-axis; the angle $\mathsf{\phi}$ inside each triangle is what $\mathsf{\textsf{tan}^{-1}}$ of the side lengths gives you.
 ```
 ::::
 
