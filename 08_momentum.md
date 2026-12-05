@@ -16,9 +16,20 @@ numbering:
 
 # Momentum & Impulse
 
-Week 8 — Foundation Mechanics (F3207)
+Foundation Mechanics (F3207)
 
 ## Revision Notes
+
+This chapter's 🔑 topic cards. The full set is on the [Battle Cards](battle_cards.md) page.
+
+:::{embed} #card-momentum
+:::
+
+:::{embed} #card-impulse
+:::
+
+:::{embed} #card-pcon
+:::
 
 ::::{card} Momentum
 
@@ -58,6 +69,13 @@ $$
 \mathsf{\vec{J} = \langle\vec{F}\rangle\,\Delta t = m\langle\vec{a}\rangle\,\Delta t = m\Delta\vec{v} = \Delta\vec{p}}
 $$
 
+
+```{figure} figures/hand/web/8_impulse_graph.png
+:alt: A graph of force against time. A curved peak shows the force during a collision, from t_0 to t_1, with the area under it labelled the integral of F dt. A shaded rectangle of height average F and width delta t, labelled average F delta t, has the same area.
+:width: 413px
+
+The impulse is the area under the force–time graph. A constant average force over the same time gives the same area.
+```
 ::::
 
 :::{card} Why use momentum instead of velocity?
@@ -96,105 +114,221 @@ $$
 
 "Closed, isolated" means no mass enters or leaves and no external force acts.
 
+
+```{figure} figures/hand/web/8_explosion.png
+:alt: A dot labelled sum of initial momenta = 0, an arrow to a BANG, then an arrow to five black momentum arrows p_1 to p_5 pointing outwards in different directions, with the equation: sum of final momenta = p_1 + p_2 + p_3 + p_4 + p_5 = 0.
+:width: 719px
+
+An explosion: the total momentum is zero before, so the pieces' momenta add up to zero after.
+```
 ::::
 
 :::{card} Worked example: calculating impulse
 
-A $\mathsf{1.2\,kg}$ ball drops onto a floor at $\mathsf{25\,m\,s^{-1}}$ downward ($\mathsf{-\hat{\jmath}}$) and rebounds at $\mathsf{10\,m\,s^{-1}}$ upward ($\mathsf{+\hat{\jmath}}$).
+A $\mathsf{1.2\,kg}$ ball hits the floor at $\mathsf{25\,m\,s^{-1}}$ downward ($\mathsf{-\hat{\jmath}}$) and rebounds at $\mathsf{10\,m\,s^{-1}}$ upward ($\mathsf{+\hat{\jmath}}$).
 
 **Impulse:**
 
 $$
-\mathsf{\vec{J} = \Delta\vec{p} = m\Delta\vec{v} = 1.2\,(10\,\hat{\jmath} - (-25\,\hat{\jmath})) = 1.2 \times 35\,\hat{\jmath} = 42\,kg\,m\,s^{-1}\,\hat{\jmath}}
+\begin{aligned} \mathsf{\vec{J} = \Delta\vec{p}} &\mathsf{{}= m(\vec{v}_f - \vec{v}_i)} \\[1ex] &\mathsf{{}= (1.2\,kg)\left(10\,m\,s^{-1}\,\hat{\jmath} - (-25\,m\,s^{-1}\,\hat{\jmath})\right) = 42\,kg\,m\,s^{-1}\,\hat{\jmath}} \end{aligned}
 $$
 
-If the contact time is $\mathsf{\Delta t = 0.020\,s}$, the **average force on the ball**:
+If the contact time is $\mathsf{\Delta t = 0.020\,s}$, the **average force on the ball** is:
 
 $$
-\mathsf{\langle\vec{F}\rangle = \dfrac{\vec{J}}{\Delta t} = \dfrac{42\,\hat{\jmath}}{0.020} = 2100\,N\,\hat{\jmath}}
+\mathsf{\langle\vec{F}\rangle = \dfrac{\vec{J}}{\Delta t} = \dfrac{42\,kg\,m\,s^{-1}\,\hat{\jmath}}{0.020\,s} = 2100\,N\,\hat{\jmath}}
 $$
 
 :::
 
 :::{card} Worked example: rocket motor
 
-A rocket at rest in space fires a motor that provides total impulse $\mathsf{29.0\,N\,s}$. The rocket's mass is $\mathsf{0.175\,kg}$.
-
-The rocket moves along $\mathsf{\hat{\imath}}$; taking magnitudes: $\mathsf{J = m\Delta v}$, so:
+A rocket of mass $\mathsf{0.175\,kg}$, at rest in space, fires a motor that gives a total impulse of $\mathsf{29.0\,N\,s}$ along $\mathsf{\hat{\imath}}$.
 
 $$
-\mathsf{\Delta v = \dfrac{J}{m} = \dfrac{29.0}{0.175} = 166\,m\,s^{-1}}
+\mathsf{\Delta v = \dfrac{J}{m} = \dfrac{29.0\,N\,s}{0.175\,kg} = 166\,m\,s^{-1}}
 $$
 
-Thus $\mathsf{\vec{v} = 166\,m\,s^{-1}\,\hat{\imath}}$ after firing.
+So $\mathsf{\vec{v} = 166\,m\,s^{-1}\,\hat{\imath}}$ after firing.
 
 :::
 
 :::{card} Worked example: rocket explosion
 
-A rocket is stationary in deep space and then explodes into two pieces. Piece 1 has momentum $\mathsf{\vec{p}_1 = 12\,kg\,m\,s^{-1}\,\hat{\imath}}$ and mass $\mathsf{m_1 = 2m_2}$.
+A rocket at rest in deep space explodes into two pieces. Piece 1 has momentum $\mathsf{\vec{p}_1 = 12\,kg\,m\,s^{-1}\,\hat{\imath}}$.
 
-The rocket starts at rest, so the total initial momentum is $\mathsf{\sum\vec{p}_i = \vec{0}}$. By conservation of momentum:
+The rocket starts at rest, so the total momentum is zero before and after:
 
 $$
-\mathsf{\vec{p}_1 + \vec{p}_2 = \vec{0} \;\Rightarrow\; \vec{p}_2 = -\vec{p}_1 = -12\,kg\,m\,s^{-1}\,\hat{\imath}}
+\begin{aligned} \mathsf{\vec{p}_1 + \vec{p}_2} &\mathsf{{}= \vec{0}} \\[1ex] \mathsf{\vec{p}_2} &\mathsf{{}= -\vec{p}_1 = -12\,kg\,m\,s^{-1}\,\hat{\imath}} \end{aligned}
 $$
 
 :::
 
 ## Practice: Momentum Problems
 
-::::{admonition} Try it yourself: man shoves stone
+Pick your cactus (see [How to revise](intro.md)). The worked examples above show full solutions.
+
+Each answer lists the battle cards it uses. Working shows values rounded to 3 or 4 significant figures, but the calculation keeps every digit until the final answer.
+
+:::::{admonition} 🌵 Warm-up
+:class: dropdown cactus
+:icon: false
+
+Each problem uses one or two battle cards, like the first part of an exam question.
+
+::::{admonition} Try it yourself: kicking a football
+:class: try-it
+:icon: false
+
+A $\mathsf{0.45\,kg}$ football at rest is kicked, and leaves the foot at $\mathsf{20\,m\,s^{-1}}$. The foot is in contact with the ball for $\mathsf{0.010\,s}$.
+
+a) What impulse does the ball receive?
+
+b) What is the average force on the ball?
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 impulse](#card-impulse), [🔑 momentum](#card-momentum).
+
+a) $\mathsf{J = \Delta p = m\Delta v = (0.45\,kg)(20\,m\,s^{-1} - 0) = 9.0\,kg\,m\,s^{-1}}$
+
+b) $\mathsf{\langle F \rangle = \dfrac{J}{\Delta t} = \dfrac{9.0\,kg\,m\,s^{-1}}{0.010\,s} = 900\,N}$
+
+:::
+
+::::
+
+::::{admonition} Try it yourself: skaters push apart
+:class: try-it
+:icon: false
+
+Two ice skaters push off from each other, starting at rest. Skater A has mass $\mathsf{60\,kg}$ and skater B has mass $\mathsf{80\,kg}$. After pushing off, skater A moves east at $\mathsf{3.0\,m\,s^{-1}}$. What is the velocity of skater B?
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 conservation of momentum](#card-pcon).
+
+Taking east as positive, the total momentum stays zero:
+
+$$
+\begin{aligned} \mathsf{m_A v_A + m_B v_B} &\mathsf{{}= 0} \\[2ex] \mathsf{v_B} &\mathsf{{}= -\dfrac{m_A v_A}{m_B} = -\dfrac{(60\,kg)(3.0\,m\,s^{-1})}{80\,kg} = -2.25\,m\,s^{-1}} \end{aligned}
+$$
+
+Skater B moves west at $\mathsf{2.25\,m\,s^{-1}}$.
+
+:::
+
+::::
+
+:::::
+
+:::::{admonition} 🌵🌵 Exam style
+:class: dropdown cactus
+:icon: false
+
+Each problem has several steps and needs more than one battle card, like a whole exam question.
+
+::::{admonition} Try it yourself: man shoves a stone
 :class: try-it
 :icon: false
 
 A $\mathsf{91\,kg}$ man lying on a frictionless surface shoves a $\mathsf{68\,g}$ stone, giving it a speed of $\mathsf{4.0\,m\,s^{-1}}$. Both start at rest.
 
-a) What is the total initial momentum of the system?
+a) What is the total momentum before the shove?
 
-b) Using conservation of momentum, find the man's recoil speed.
+b) Find the man's recoil velocity.
 
 :::{admonition} Answer
 :class: dropdown
 
-a) Both start at rest so $\mathsf{\sum\vec{p}_i = 0}$.
+Cards used: [🔑 conservation of momentum](#card-pcon), [🔧 units and prefixes](#card-units).
 
-b) $\mathsf{\sum\vec{p}_f = 0}$:
+a) Both start at rest, so $\mathsf{\sum\vec{p}_i = \vec{0}}$.
 
-Taking the stone's direction as $\mathsf{+\hat{\imath}}$, the momentum equation becomes a scalar equation along that axis:
+b) Taking the stone's direction as positive, and converting $\mathsf{68\,g = 0.068\,kg}$:
 
 $$
-\mathsf{m_1 v_{1x} + m_2 v_{2x} = 0 \;\Rightarrow\; v_{1x} = -\dfrac{m_2 v_{2x}}{m_1} = -\dfrac{68 \times 10^{-3} \times 4.0}{91} \approx -3.0 \times 10^{-3}\,m\,s^{-1}}
+\begin{aligned} \mathsf{m_1 v_1 + m_2 v_2} &\mathsf{{}= 0} \\[2ex] \mathsf{v_1} &\mathsf{{}= -\dfrac{m_2 v_2}{m_1} = -\dfrac{(0.068\,kg)(4.0\,m\,s^{-1})}{91\,kg} = -3.0 \times 10^{-3}\,m\,s^{-1}} \end{aligned}
 $$
 
-The man recoils at speed $\mathsf{3.0\,mm\,s^{-1}}$ in the $\mathsf{-\hat{\imath}}$ direction.
+The man recoils at $\mathsf{3.0\,mm\,s^{-1}}$ in the opposite direction to the stone.
 
 :::
 
 ::::
 
-::::{admonition} Try it yourself: collisions
+::::{admonition} Try it yourself: carts that stick together
 :class: try-it
 :icon: false
 
-Two ice skaters push off from each other from rest. Skater A has mass $\mathsf{60\,kg}$ and Skater B has mass $\mathsf{80\,kg}$. After pushing off, Skater A moves east at $\mathsf{3.0\,m\,s^{-1}}$.
+A $\mathsf{2.0\,kg}$ cart moving at $\mathsf{3.0\,m\,s^{-1}}$ hits a $\mathsf{1.0\,kg}$ cart at rest, and the two stick together.
 
-a) What is the velocity of Skater B?
+a) Find their velocity after the collision.
+
+b) Find the kinetic energy before and after. Was the collision elastic?
 
 :::{admonition} Answer
 :class: dropdown
 
-Taking east as the positive $\mathsf{x}$-direction, $\mathsf{\sum\vec{p}_i = 0}$, so the x-component equation gives:
+Cards used: [🔑 conservation of momentum](#card-pcon), [🔑 kinetic energy](#card-ke).
+
+a) Momentum is conserved:
 
 $$
-\mathsf{m_A v_{Ax} + m_B v_{Bx} = 0 \;\Rightarrow\; v_{Bx} = -\dfrac{m_A v_{Ax}}{m_B} = -\dfrac{60 \times 3.0}{80} = -2.25\,m\,s^{-1}}
+\begin{aligned} \mathsf{(2.0\,kg)(3.0\,m\,s^{-1}) + 0} &\mathsf{{}= (3.0\,kg)\,v} \\[1ex] \mathsf{v} &\mathsf{{}= 2.0\,m\,s^{-1}} \end{aligned}
 $$
 
-Skater B moves at $\mathsf{2.25\,m\,s^{-1}}$ westward.
+b)
+$$
+\begin{aligned} \mathsf{KE_i} &\mathsf{{}= \dfrac{1}{2}(2.0\,kg)(3.0\,m\,s^{-1})^2 = 9.0\,J} \\[2ex] \mathsf{KE_f} &\mathsf{{}= \dfrac{1}{2}(3.0\,kg)(2.0\,m\,s^{-1})^2 = 6.0\,J} \end{aligned}
+$$
+
+$\mathsf{3.0\,J}$ of kinetic energy became heat and sound, so the collision was inelastic. Momentum is conserved; kinetic energy is not.
 
 :::
 
 ::::
+
+:::::
+
+:::::{admonition} 🌵🌵🌵 Going further
+:class: dropdown cactus
+:icon: false
+
+Not examined: something extra for the curious.
+
+::::{admonition} Going further: why a rifle kicks but does not hurt (much)
+:class: try-it
+:icon: false
+
+A $\mathsf{4.0\,kg}$ rifle fires a $\mathsf{10\,g}$ bullet at $\mathsf{400\,m\,s^{-1}}$.
+
+a) Find the rifle's recoil speed.
+
+b) Compare the kinetic energies of the bullet and the rifle.
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 conservation of momentum](#card-pcon), [🔑 kinetic energy](#card-ke).
+
+a) $\mathsf{v_{\textsf{rifle}} = \dfrac{m_b v_b}{m_r} = \dfrac{(0.010\,kg)(400\,m\,s^{-1})}{4.0\,kg} = 1.0\,m\,s^{-1}}$
+
+b)
+$$
+\begin{aligned} \mathsf{KE_{\textsf{bullet}}} &\mathsf{{}= \dfrac{1}{2}(0.010\,kg)(400\,m\,s^{-1})^2 = 800\,J} \\[2ex] \mathsf{KE_{\textsf{rifle}}} &\mathsf{{}= \dfrac{1}{2}(4.0\,kg)(1.0\,m\,s^{-1})^2 = 2.0\,J} \end{aligned}
+$$
+
+Both get the same size of momentum, but the light bullet gets 400 times more kinetic energy. Since $\mathsf{KE = p^2/2m}$, the energy goes mostly to the lighter object.
+
+:::
+
+::::
+
+:::::
 
 ::::{admonition} 🐍 **Optional** Python example
 :class: warning dropdown

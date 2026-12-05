@@ -38,3 +38,28 @@
 .dark .myst-admonition.battle-everywhere > .myst-admonition-header .myst-admonition-header-text { background-color: #3C3489 !important; color: #CECBF6 !important; }
 .dark .myst-admonition.battle-topic > .myst-admonition-header,
 .dark .myst-admonition.battle-topic > .myst-admonition-header .myst-admonition-header-text { background-color: #72243E !important; color: #F4C0D1 !important; }
+
+/* Page background: neutral off-white #FBFBFB in light mode only
+   (see "Accessible slides and figures design choices"). Dark mode is unchanged. */
+html:not(.dark) {
+    --myst-color-bg: #FBFBFB;
+}
+html:not(.dark) body:not(.dark),
+html:not(.dark) body:not(.dark) .bg-white {
+    background-color: #FBFBFB !important;
+}
+
+/* Cactus practice dropdowns (one, two, three cactuses): pale green header */
+.myst-admonition.cactus {
+    border-left-color: #1E7B3A !important;
+}
+.myst-admonition.cactus > .myst-admonition-header,
+.myst-admonition.cactus > .myst-admonition-header .myst-admonition-header-text {
+    background-color: #E6F2E9 !important;
+    color: #14532D !important;
+}
+.dark .myst-admonition.cactus > .myst-admonition-header,
+.dark .myst-admonition.cactus > .myst-admonition-header .myst-admonition-header-text {
+    background-color: #14532D !important;
+    color: #C6E9D0 !important;
+}

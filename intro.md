@@ -16,44 +16,62 @@ numbering: false
 
 This module explores **Kinematics** (how objects move) and **Dynamics** (why objects move), and includes introductory topics on numbers, units, and directions.
 
-:::{tip} ★ Python content is optional
-:icon: false
+## How to use this book
 
-The Python examples throughout these notes are an **optional extra** and are entirely formative — ignoring them will have no impact on your grade. If you would like to try them, see [How to run the notebooks](#sec:run-notebooks) below.
+This book goes alongside the lectures and workshops. There is one chapter for each topic, and each chapter has the same parts:
+
+- **Topic battle cards** at the top: the key formulas for that chapter, with when to use them and what to watch out for. All the cards are together on the [Battle Cards](battle_cards.md) page.
+- **Revision notes**: the ideas from the lectures, in short sections.
+- **Practice**: a worked example, then **Try it yourself** problems. Have a go on paper before you open the answer.
+
+Throughout the book, **★ Need to know** means you need to remember it, and **✅ Provided** means it is given to you in the exam.
+
+The hand-drawn figures use the same colours everywhere, and every arrow also has a label:
+
+```{figure} figures/hand/web/0_key.png
+:alt: A hand-drawn key. A red arrow means force. A green arrow means acceleration. A navy arrow means velocity, displacement or momentum. Black is used for objects and angles.
+:width: 525px
+
+Colour key for the hand-drawn figures.
+```
+
+You can switch between light and dark mode with the sun/moon icon at the top right of the page. A PDF version of the book [v1: 05-12-26] is on Canvas.
+
+## How to revise: pick your cactus
+
+Everyone comes to this module from a different place. Pick the level that sounds like you, and change your mind whenever you like.
+
+:::{card} 🌵 One cactus: "I just want to pass"
+
+- Start with the **🔧 Toolbox** and **⚡ Everywhere** battle cards. They come up in almost every question.
+- Then learn the **★ Need to know** formula on each **🔑 Topic** card. Every exam has a question on every topic, so don't skip a topic.
+- Do the **Try it yourself** problems in each chapter before you open the answers.
+- Try the past papers on Canvas. Many marks come from the first parts of each question: choosing the right formula, putting in the numbers, giving units.
+
 :::
 
----
+:::{card} 🌵🌵 Two cactuses: "I want to ace the exam"
 
-(sec:run-notebooks)=
-## How to run the notebooks
+- Learn **all** the battle cards, including every **Watch out** line. Those are the mistakes that lose marks.
+- Do the past papers on Canvas under timed conditions, then mark your own work with the marking scheme.
+- Try more problems from the end of the matching Cutnell & Johnson chapter.
+- Explain a worked example out loud to a friend. If you get stuck, that is the bit to revise.
 
-The Python examples in these notes are interactive — you can run and edit the code yourself. You do not need to install anything to get started.
+:::
 
-### Option 1 — Run in your browser (recommended for beginners)
+:::{card} 🌵🌵🌵 Three cactuses: "This is all revision for me: show me something new"
 
-The easiest way is to use **Google Colab**, which runs entirely in your web browser and requires only a Google account.
+- Try the **optional Python** examples, then change them: new numbers, a loop over many angles, a plot of how the answer changes. See [Optional Python](optional-python.md).
+- Ask "what if?". What happens to a projectile's range if you double the speed? Why does a rolling ball lose the race to a block sliding without friction?
+- Check your answers in extreme cases: what happens when the angle is 0° or 90°, or the mass becomes very large?
+- Go further in Cutnell & Johnson: the harder problems at the end of each chapter.
 
-::::{admonition} 🐍 Getting started with Google Colab
-:class: warning dropdown
+:::
+
+## Optional Python
+
+:::{tip} 🐍 Python content is optional
 :icon: false
 
-1. At the top of any page in this book, click the **rocket icon** 🚀 and select **Colab**.
-2. Google Colab will open the notebook in a new browser tab.
-3. You may see a warning saying "This notebook was not authored by Google" — click **Run anyway**.
-4. To run a code cell, click on it and press **Shift + Enter** (or click the ▶ play button on the left of the cell).
-5. The first run may take 10–20 seconds to start up — this is normal.
-6. You can edit any code cell and re-run it to experiment.
-
-You do not need to save anything — Colab runs a temporary copy that disappears when you close the tab. If you want to keep your changes, click **File → Save a copy in Drive**.
-
-::::
-
-### Option 2 — Run on your own computer
-
-If you would like to run the notebooks offline on your own computer, install **Anaconda**:
-
-1. Go to [anaconda.com](https://www.anaconda.com/) and download the free individual edition for your operating system.
-2. Run the installer and follow the steps (the defaults are fine).
-3. Once installed, open **Anaconda Navigator** and launch **JupyterLab**.
-4. Navigate to the folder where you saved the notebook file and open it.
-5. Run cells with **Shift + Enter**.
+The Python examples throughout these notes are an **optional extra** and are entirely formative: ignoring them will have no impact on your grade. If you would like to try them, see [Optional Python](optional-python.md) for how to run them in your browser or on your own computer.
+:::

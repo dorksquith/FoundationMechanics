@@ -7,10 +7,15 @@ project:
   # keywords: []
   # authors: []
   github: https://github.com/dorksquith/FoundationMechanics
+  license: CC-BY-4.0
+  # Short, baseline-sitting parallel sign for subscripts, matching the height of \perp
+  math:
+    '\para': '{\raisebox{0.15em}{$\scriptscriptstyle\parallel$}}'
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
   toc:
     - file: intro.md
     - file: battle_cards.md
+    - file: constants.md
     - file: 01_numbersunitsdirections.md
     - file: 02_kinematics.md
     - file: 03_projectiles.md
@@ -21,6 +26,7 @@ project:
     - file: 08_momentum.md
     - file: 09_angular_vars.md
     - file: 10_rotation.md
+    - file: optional-python.md
 site:
   template: book-theme
   options:

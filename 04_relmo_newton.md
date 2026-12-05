@@ -16,9 +16,17 @@ numbering:
 
 # Relative Motion & Newton's Laws
 
-Week 4 — Foundation Mechanics (F3207)
+Foundation Mechanics (F3207)
 
 ## Revision Notes
+
+This chapter's 🔑 topic cards. The full set is on the [Battle Cards](battle_cards.md) page.
+
+:::{embed} #card-relvel
+:::
+
+:::{embed} #card-n3
+:::
 
 :::{card} Reference frames and relative velocity
 
@@ -58,15 +66,13 @@ The velocity of A relative to B is equal and opposite to the velocity of B relat
 
 :::{card} Worked example: popcorn on a train
 
-I am on a train moving north at $\mathsf{10\,m\,s^{-1}\,\hat{n}}$. My daughter throws popcorn toward me at $\mathsf{0.80\,m\,s^{-1}\,(-\hat{n})}$ relative to the train.
+I am on a train moving north at $\mathsf{10\,m\,s^{-1}\,\hat{n}}$. My daughter throws popcorn towards me at $\mathsf{0.80\,m\,s^{-1}\,(-\hat{n})}$ relative to the train.
 
-The velocity of the popcorn relative to an observer outside the train:
+The velocity of the popcorn (P) relative to an observer (O) outside the train (T):
 
 $$
-\mathsf{\vec{v}_{P,O} = \vec{v}_{P,T} + \vec{v}_{T,O} = -0.80\,\hat{n} + 10\,\hat{n} = 9.2\,m\,s^{-1}\,\hat{n}}
+\begin{aligned} \mathsf{\vec{v}_{P,O}} &\mathsf{{}= \vec{v}_{P,T} + \vec{v}_{T,O}} \\[1ex] &\mathsf{{}= -0.80\,m\,s^{-1}\,\hat{n} + 10\,m\,s^{-1}\,\hat{n} = 9.2\,m\,s^{-1}\,\hat{n}} \end{aligned}
 $$
-
-The popcorn moves north at $\mathsf{9.2\,m\,s^{-1}}$ as seen from the platform.
 
 :::
 
@@ -100,6 +106,13 @@ $$
 
 The **net force** (vector sum of all forces) equals mass times acceleration. If you know the forces, you can find the acceleration and hence the motion.
 
+
+```{figure} figures/hand/web/4_bus.png
+:alt: Three sketches of a bus seen from above, moving to the right along a dotted line with a navy velocity arrow v, each with its free-body force beside it. Braking: a green double arrow ma points backwards, and the force F_A on a dot points backwards. Speeding up: ma points forwards, and F_A points forwards. Turning onto a curved dashed path: a green double arrow m a_c points sideways towards the turn, and the force F_c points the same way.
+:width: 573px
+
+A bus braking, speeding up and turning. In each case the net force points the same way as the acceleration, not necessarily the way the bus is moving.
+```
 ::::
 
 ::::{card} Newton's Third Law (N3)
@@ -119,79 +132,228 @@ The N3 pair of forces always acts on **different** objects — never on the same
 
 ## Practice: Newton's Laws and Relative Motion
 
+Pick your cactus (see [How to revise](intro.md)). The worked examples above and below show full solutions.
+
 ::::{card} Worked example: braking train
 
-A train (mass $\mathsf{m_T = 5.0 \times 10^4\,kg}$) brakes uniformly to a stop from $\mathsf{10\,m\,s^{-1}}$ in $\mathsf{34\,s}$.
+A train (mass $\mathsf{5.0 \times 10^4\,kg}$) brakes uniformly to a stop from $\mathsf{10\,m\,s^{-1}}$ in $\mathsf{34\,s}$. A passenger of mass $\mathsf{50\,kg}$ sits on the train.
 
-A passenger (mass $\mathsf{50\,kg}$) sits on the train.
-
-**Acceleration of the train:**
-
-Taking $\mathsf{\hat{n}}$ as northward, $\mathsf{\vec{u} = 10\,m\,s^{-1}\,\hat{n}}$ and $\mathsf{\vec{v} = \vec{0}}$. From $\mathsf{\vec{v} = \vec{u} + \vec{a}t}$:
+**Acceleration of the train.** Taking $\mathsf{\hat{n}}$ as north, $\mathsf{\vec{u} = 10\,m\,s^{-1}\,\hat{n}}$ and $\mathsf{\vec{v} = \vec{0}}$. From $\mathsf{\vec{v} = \vec{u} + \vec{a}t}$:
 
 $$
-\mathsf{\vec{a} = \dfrac{\vec{v} - \vec{u}}{t} = \dfrac{\vec{0} - 10\,\hat{n}}{34} = -0.29\,m\,s^{-2}\,\hat{n}}
+\mathsf{\vec{a} = \dfrac{\vec{v} - \vec{u}}{t} = \dfrac{\vec{0} - 10\,m\,s^{-1}\,\hat{n}}{34\,s} = -0.29\,m\,s^{-2}\,\hat{n}}
 $$
 
-**Force on the passenger (N2):**
+**Force on the passenger (Newton's second law).** The passenger slows down with the train:
+
+```{figure} figures/hand/web/4_fbd_passenger.png
+:alt: Left: a stick figure sitting on a train seat, with a navy arrow v showing the train moving to the right. Right: the passenger's free-body diagram while braking. A dot has a normal force F_N up from the seat, the gravitational force F_g down, and a second normal force F_N to the left from the seat back. A green double arrow ma points to the left.
+:width: 477px
+
+While the train brakes, the seat back pushes the passenger backwards, opposite to the velocity, so the acceleration points backwards too.
+```
 
 $$
-\mathsf{\vec{F}_D = m_D\vec{a} = 50 \times (-0.29)\,\hat{n} = -14\,N\,\hat{n}}
+\mathsf{\vec{F} = m\vec{a} = (50\,kg)(-0.29\,m\,s^{-2}\,\hat{n}) = -15\,N\,\hat{n}}
 $$
 
-The force is southward (opposing the train's north motion) — the seat pushes the passenger backward.
+The force is southward, opposite to the motion: the seat pushes the passenger backwards.
 
 ::::
 
-::::{admonition} Try it yourself: relative velocity on a river
+Each answer lists the battle cards it uses. Working shows values rounded to 3 or 4 significant figures, but the calculation keeps every digit until the final answer.
+
+:::::{admonition} 🌵 Warm-up
+:class: dropdown cactus
+:icon: false
+
+Each problem uses one or two battle cards, like the first part of an exam question.
+
+::::{admonition} Try it yourself: sliding puck
 :class: try-it
 :icon: false
 
-A swimmer can swim at $\mathsf{1.50\,m\,s^{-1}}$ relative to still water. They swim directly across a river that flows east at $\mathsf{0.80\,m\,s^{-1}}$.
-
-a) What is the swimmer's speed relative to the river bank?
-
-b) If the river is $\mathsf{30.0\,m}$ wide, how long does it take to cross?
-
-:::{admonition} Answer
-:class: dropdown
-
-a) Using the relative velocity rule: $\mathsf{\vec{v}_{S,bank} = \vec{v}_{S,water} + \vec{v}_{water,bank}}$. The swimmer's velocity relative to the water points north ($\mathsf{1.50\,m\,s^{-1}\,\hat{\jmath}}$) and the current points east ($\mathsf{0.80\,m\,s^{-1}\,\hat{\imath}}$). These are perpendicular, so the speed relative to the bank is:
-
-$$
-\mathsf{|\vec{v}_{S,bank}| = \sqrt{1.50^2 + 0.80^2} = \sqrt{2.25 + 0.64} = 1.70\,m\,s^{-1}}
-$$
-
-b) The crossing time depends only on the northward component (the river width is crossed at $\mathsf{1.50\,m\,s^{-1}}$):
-
-$$
-\mathsf{t = \dfrac{30.0}{1.50} = 20.0\,s}
-$$
-
-:::
-
-::::
-
-::::{admonition} Try it yourself: applying Newton's laws
-:class: try-it
-:icon: false
-
-A hockey puck of mass $\mathsf{0.17\,kg}$ is struck and slides on ice. A frictional force of $\mathsf{0.050\,N}$ opposes the motion.
+A hockey puck of mass $\mathsf{0.17\,kg}$ slides on ice. A friction force of $\mathsf{0.050\,N}$ opposes its motion.
 
 a) Write down Newton's second law for the puck in the direction of motion.
 
-b) What is the magnitude of the puck's deceleration?
+b) What is the size of the puck's deceleration?
 
 :::{admonition} Answer
 :class: dropdown
 
-a) Taking the direction of motion as positive, the friction force is $\mathsf{-0.050\,N}$. Newton's second law along that direction: $\mathsf{\sum F = ma \;\Rightarrow\; -0.050 = 0.17\,a}$
+Cards used: [⚡ Newton's second law](#card-n2), [🔧 free-body diagrams](#card-fbd).
 
-b) $\mathsf{a = \dfrac{-0.050}{0.17} = -0.29\,m\,s^{-2}}$; magnitude $\mathsf{0.29\,m\,s^{-2}}$
+```{figure} figures/hand/web/4_fbd_puck.png
+:alt: Left: a hockey puck sliding to the right on ice, with a navy arrow v. Right: its free-body diagram. A dot has the normal force F_N up, the gravitational force F_g down and friction F_mu to the left. A green double arrow ma points to the left.
+:width: 552px
+
+The puck moves forward, but the only sideways force is friction, backwards, so it slows down.
+```
+
+a) Taking the direction of motion as positive, friction is $\mathsf{F_\mu = -0.050\,N}$:
+
+$$
+\mathsf{{\textstyle\sum} F = ma \quad\Rightarrow\quad -0.050\,N = (0.17\,kg)\,a}
+$$
+
+b) $\mathsf{a = \dfrac{-0.050\,N}{0.17\,kg} = -0.29\,m\,s^{-2}}$, so the deceleration is $\mathsf{0.29\,m\,s^{-2}}$.
 
 :::
 
 ::::
+
+::::{admonition} Try it yourself: the dog pulls the Earth
+:class: try-it
+:icon: false
+
+A large, sleepy dog of mass $\mathsf{60\,kg}$ lies on the ground. The Earth pulls the dog down with a force equal to the dog's $\mathsf{mg}$.
+
+a) How big is the force the dog exerts on the Earth?
+
+b) What acceleration does this give the Earth? Use the {term}`mass of the Earth`.
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 Newton's third law](#card-n3), [⚡ Newton's second law](#card-n2), [⚡ gravitational force](#card-weight).
+
+a) By Newton's third law, the dog pulls the Earth with a force of the same size:
+
+$$
+\mathsf{F = mg = (60\,kg)(9.81\,m\,s^{-2}) = 589\,N}
+$$
+
+b)
+$$
+\mathsf{a_E = \dfrac{F}{m_E} = \dfrac{589\,N}{5.9742 \times 10^{24}\,kg} = 9.9 \times 10^{-23}\,m\,s^{-2}}
+$$
+
+Same force, wildly different accelerations: that is why the Earth seems not to move.
+
+:::
+
+::::
+
+:::::
+
+:::::{admonition} 🌵🌵 Exam style
+:class: dropdown cactus
+:icon: false
+
+Each problem has several steps and needs more than one battle card, like a whole exam question.
+
+::::{admonition} Try it yourself: swimming across a river
+:class: try-it
+:icon: false
+
+A swimmer can swim at $\mathsf{1.50\,m\,s^{-1}}$ relative to still water. They aim straight across a river $\mathsf{30.0\,m}$ wide that flows east at $\mathsf{0.80\,m\,s^{-1}}$.
+
+a) What is the swimmer's speed relative to the river bank?
+
+b) How long does it take to cross?
+
+c) How far downstream do they land, and at what angle to the straight-across line do they move?
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 relative velocity](#card-relvel), [🔑 vector magnitude](#card-magnitude), [🔑 direction of a vector](#card-direction).
+
+```{figure} figures/hand/web/4_river.png
+:alt: Three navy velocity triangles for swimmers crossing a river, labelled A, B and C. In each, the river's velocity v_RS points along the bank, the swimmer's velocity relative to the river is a dotted arrow, and the swimmer's velocity relative to the shore is the solid arrow that adds them.
+:width: 709px
+
+Three swimmers crossing a river. In each triangle, the velocity relative to the shore is the sum of the swimmer's velocity relative to the river and the river's velocity relative to the shore.
+```
+
+a) $\mathsf{\vec{v}_{S,B} = \vec{v}_{S,W} + \vec{v}_{W,B}}$. The swimmer's velocity relative to the water points north and the current points east, so they are perpendicular:
+
+$$
+\mathsf{|\vec{v}_{S,B}| = \sqrt{(1.50\,m\,s^{-1})^2 + (0.80\,m\,s^{-1})^2} = 1.70\,m\,s^{-1}}
+$$
+
+b) Only the northward part carries the swimmer across:
+
+$$
+\mathsf{t = \dfrac{30.0\,m}{1.50\,m\,s^{-1}} = 20.0\,s}
+$$
+
+c)
+$$
+\begin{aligned} \mathsf{\textsf{downstream}} &\mathsf{{}= (0.80\,m\,s^{-1})(20.0\,s) = 16.0\,m} \\[2ex] \mathsf{\theta} &\mathsf{{}= \textsf{tan}^{-1}\!\left(\dfrac{0.80}{1.50}\right) = 28.1^\circ \textsf{ east of straight across}} \end{aligned}
+$$
+
+:::
+
+::::
+
+::::{admonition} Try it yourself: plane in a crosswind
+:class: try-it
+:icon: false
+
+A plane flies at $\mathsf{250\,m\,s^{-1}}$ relative to the air, pointing due north. A wind blows towards the east at $\mathsf{30\,m\,s^{-1}}$.
+
+a) Write the plane's velocity relative to the ground in unit-vector notation, with $\mathsf{\hat{\imath}}$ east and $\mathsf{\hat{\jmath}}$ north.
+
+b) Find its speed and direction relative to the ground.
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 relative velocity](#card-relvel), [🔧 unit-vector notation](#card-unitvec), [🔑 vector magnitude](#card-magnitude), [🔑 direction of a vector](#card-direction).
+
+a) $\mathsf{\vec{v}_{P,G} = \vec{v}_{P,A} + \vec{v}_{A,G} = 30\,m\,s^{-1}\,\hat{\imath} + 250\,m\,s^{-1}\,\hat{\jmath}}$
+
+b)
+$$
+\begin{aligned} \mathsf{v} &\mathsf{{}= \sqrt{(30\,m\,s^{-1})^2 + (250\,m\,s^{-1})^2} = 252\,m\,s^{-1}} \\[2ex] \mathsf{\theta} &\mathsf{{}= \textsf{tan}^{-1}\!\left(\dfrac{30}{250}\right) = 6.8^\circ \textsf{ east of north}} \end{aligned}
+$$
+
+:::
+
+::::
+
+:::::
+
+:::::{admonition} 🌵🌵🌵 Going further
+:class: dropdown cactus
+:icon: false
+
+Not examined: something extra for the curious.
+
+::::{admonition} Going further: why is the flight home quicker?
+:class: try-it
+:icon: false
+
+A flight from London to Chicago takes about 8 hours, but the return takes about 7 hours. Take the distance as $\mathsf{6400\,km}$ each way, and suppose a steady wind (the jet stream) blows from Chicago towards London.
+
+a) Find the plane's speed relative to the air.
+
+b) Find the speed of the wind.
+
+:::{admonition} Answer
+:class: dropdown
+
+Cards used: [🔑 relative velocity](#card-relvel), [🔑 average velocity](#card-avgvel).
+
+With the wind, ground speed = $\mathsf{v + w}$; against it, $\mathsf{v - w}$:
+
+$$
+\begin{aligned} \mathsf{v + w} &\mathsf{{}= \dfrac{6400\,km}{7.0\,h} = 914\,km\,h^{-1}} \\[2ex] \mathsf{v - w} &\mathsf{{}= \dfrac{6400\,km}{8.0\,h} = 800\,km\,h^{-1}} \end{aligned}
+$$
+
+a) Adding: $\mathsf{2v = 1714\,km\,h^{-1}}$, so $\mathsf{v = 857\,km\,h^{-1}}$.
+
+b) Subtracting: $\mathsf{2w = 114\,km\,h^{-1}}$, so $\mathsf{w = 57\,km\,h^{-1}}$.
+
+Real jet-stream winds vary a lot, and planes choose routes to ride them.
+
+:::
+
+::::
+
+:::::
 
 ::::{admonition} 🐍 **Optional** Python example
 :class: warning dropdown
