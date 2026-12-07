@@ -5,6 +5,10 @@ Each version is tagged in git and published as a GitHub Release with the PDF att
 - Minor versions (v1.1, v1.2, …): corrections and additions during the year.
 - Major versions (v2.0, …): a new academic year's edition or a big restructure.
 
+## v1.1 (7 December 2026)
+
+PDF: vector arrows were printed as a tilde (for example ã instead of a with an arrow). Fixed. The website was not affected.
+
 ## v1.0 (5 December 2026)
 
 First public release: revision notes for all ten chapters, 46 battle cards, Table of Physical Constants, hand-drawn figures, practice problems at three levels (🌵 Warm-up, 🌵🌵 Exam style, 🌵🌵🌵 Going further) and optional Python examples.
