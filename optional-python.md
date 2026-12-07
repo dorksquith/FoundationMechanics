@@ -28,8 +28,8 @@ The easiest way is to use **Google Colab**, which runs entirely in your web brow
 :class: warning dropdown
 :icon: false
 
-1. At the top of any page in this book, click the **rocket icon** 🚀 and select **Colab**.
-2. Google Colab will open the notebook in a new browser tab.
+1. Open the **🐍 Optional Python example** box near the end of any chapter, and click **Open this chapter's Python examples in Google Colab** at the top of it.
+2. Google Colab opens that chapter's examples as a notebook in a new browser tab.
 3. You may see a warning saying "This notebook was not authored by Google" — click **Run anyway**.
 4. To run a code cell, click on it and press **Shift + Enter** (or click the ▶ play button on the left of the cell).
 5. The first run may take 10–20 seconds to start up — this is normal.
@@ -46,5 +46,5 @@ If you would like to run the notebooks offline on your own computer, install **A
 1. Go to [anaconda.com](https://www.anaconda.com/) and download the free individual edition for your operating system.
 2. Run the installer and follow the steps (the defaults are fine).
 3. Once installed, open **Anaconda Navigator** and launch **JupyterLab**.
-4. Navigate to the folder where you saved the notebook file and open it.
+4. Get the chapter's notebook: open it in Colab (Option 1) and choose **File → Download → Download .ipynb**, or download it from the [notebooks folder on GitHub](https://github.com/dorksquith/FoundationMechanics/tree/main/notebooks). Then find the file in JupyterLab and open it.
 5. Run cells with **Shift + Enter**.

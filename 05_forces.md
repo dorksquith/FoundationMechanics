@@ -518,6 +518,8 @@ b) The station and everyone in it are falling towards the Earth all the time. Th
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/05_forces.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: sliding penguin**
 
 A penguin slides at constant speed down a slope at $\mathsf{11^\circ}$. Find $\mathsf{\mu_k}$.

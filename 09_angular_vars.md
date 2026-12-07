@@ -299,6 +299,8 @@ About two minutes: watch a sunset and you can see it.
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/09_angular_vars.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: ceiling fan**
 
 Blades start from rest and reach $\mathsf{0.50\,rev\,s^{-1}}$ after $\mathsf{2\,rev}$. Find $\mathsf{\alpha}$ and speed after $\mathsf{8\,rev}$.

@@ -389,6 +389,8 @@ b) The sliding block has $\mathsf{v = \sqrt{2gh} = 6.3\,m\,s^{-1}}$. The ball is
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/10_rotation.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: spinning wheel**
 
 A wheel with $\mathsf{\mathcal{I} = 2.00\,kg\,m^2}$ starts from rest; a torque of $\mathsf{4.00\,N\,m}$ acts for $\mathsf{5.00\,s}$.

@@ -359,6 +359,8 @@ Real jet-stream winds vary a lot, and planes choose routes to ride them.
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/04_relmo_newton.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: braking train**
 
 A train brakes from $\mathsf{10\,m\,s^{-1}}$ to rest in $\mathsf{34\,s}$. Find the acceleration and the force on a $\mathsf{50\,kg}$ passenger.

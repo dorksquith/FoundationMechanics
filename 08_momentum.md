@@ -334,6 +334,8 @@ Both get the same size of momentum, but the light bullet gets 400 times more kin
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/08_momentum.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: ball bouncing**
 
 A $\mathsf{1.2\,kg}$ ball hits the floor at $\mathsf{25\,m\,s^{-1}}$ downward and rebounds at $\mathsf{10\,m\,s^{-1}}$ upward, in contact for $\mathsf{0.020\,s}$. Find the impulse and average force.

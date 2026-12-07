@@ -316,6 +316,8 @@ Compare 38.4 m at 35° in the angled launch problem. Real balls go less far, and
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/03_projectiles.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: horizontal launch**
 
 A ball is kicked horizontally at $\mathsf{5.00\,m\,s^{-1}}$ from a table $\mathsf{1.20\,m}$ high. Find the time of flight and horizontal range.

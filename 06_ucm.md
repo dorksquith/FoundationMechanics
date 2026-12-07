@@ -370,6 +370,8 @@ Compare $\mathsf{mg = 687\,N}$: the floor pushes up about 0.3% less. If the Eart
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/06_ucm.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: Ferris wheel**
 
 The Ferris wheel has $\mathsf{r = 38\,m}$, $\mathsf{T = 120\,s}$. Find $\mathsf{\omega_{max}}$ and the tangential speed $\mathsf{30\,s}$ into uniform deceleration to rest in $\mathsf{60\,s}$.

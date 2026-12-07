@@ -338,6 +338,8 @@ Your lecture slides show the same steps.
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/02_kinematics.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: runway take-off**
 
 An aeroplane starts from rest; in the first second it travels 2.20 m. Find the acceleration and speed after 4.00 s.

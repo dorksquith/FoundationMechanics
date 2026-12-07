@@ -363,6 +363,8 @@ b) $\mathsf{t = \dfrac{1.0 \times 10^5\,J}{4.88 \times 10^5\,W} = 0.20\,s}$. A t
 :class: warning dropdown
 :icon: false
 
+[Open this chapter's Python examples in Google Colab](https://colab.research.google.com/github/dorksquith/FoundationMechanics/blob/main/notebooks/07_energy.ipynb) (runs in your browser, nothing to install). See [](optional-python.md) for how it works.
+
 **Worked example: projectile energy**
 
 A $\mathsf{3.5\,kg}$ projectile uses energy equivalent to a $\mathsf{120\,W}$ lightbulb for $\mathsf{60\,s}$. Find maximum height and KE at half-height.
