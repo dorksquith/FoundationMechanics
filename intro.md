@@ -35,7 +35,7 @@ The hand-drawn figures use the same colours everywhere, and every arrow also has
 Colour key for the hand-drawn figures.
 ```
 
-You can switch between light and dark mode with the sun/moon icon at the top right of the page. A PDF version of the book (v1.1, 7 December 2026) is on Canvas. See the [version history](https://github.com/dorksquith/FoundationMechanics/blob/main/CHANGELOG.md) for what has changed.
+You can switch between light and dark mode with the sun/moon icon at the top right of the page. A PDF version of the book (v1.2, 7 December 2026) is on Canvas. See the [version history](https://github.com/dorksquith/FoundationMechanics/blob/main/CHANGELOG.md) for what has changed.
 
 ## How to revise: pick your cactus
 
